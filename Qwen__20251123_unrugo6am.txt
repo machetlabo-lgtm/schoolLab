@@ -1,0 +1,29 @@
+school-chem-lab-sim/
+├── public/
+│   └── assets/
+│       └── models/
+│           └── beaker.glb      ← (placeholder – سيتم استبداله لاحقًا بـ glTF حقيقي)
+├── src/
+│   ├── assets/
+│   │   └── chemicals.json      ← مثال المواد
+│   ├── chemistry/
+│   │   ├── types.ts            ← أنواع TypeScript للمواد والتفاعلات
+│   │   └── engine.ts           ← محرك الكيمياء الأساسي
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── MeasurementPanel.tsx
+│   │   │   ├── Toolbar.tsx
+│   │   │   └── SafetyWarning.tsx
+│   │   └── lab/
+│   │       ├── LabScene.tsx
+│   │       ├── Beaker.tsx
+│   │       └── LiquidLevel.tsx
+│   ├── store/
+│   │   └── useLabStore.ts      ← Zustand للحالة العالمية
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
